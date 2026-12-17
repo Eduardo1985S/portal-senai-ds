@@ -101,3 +101,16 @@ code{font-family:"JetBrains Mono",monospace;font-size:.92em;background:var(--pap
   html{scroll-behavior:auto}
   .card{transition:none}
 }
+
+.capacidades{background:var(--papel-2);border:1.5px solid var(--tinta);border-radius:6px;
+  padding:1rem 1.2rem;max-width:44rem}
+.capacidades h3{font-size:1.12rem;margin:1.1rem 0 .5rem}
+.capacidades h3:first-of-type{margin-top:.6rem}
+.cap-nota{color:var(--tinta-2);margin:.2rem 0}
+.cap-lista{list-style:none;padding:0;margin:0}
+.cap-lista li{padding:.45rem 0;border-bottom:1px dotted var(--linha)}
+.cap-lista li:last-child{border-bottom:none}
+.cap-num{font-family:"JetBrains Mono",monospace;font-size:.85rem;font-weight:700;
+  color:var(--vermelhao);margin-right:.45rem}
+.cap-soc{padding-left:1.3rem;margin:0}
+.cap-soc li{margin:.3rem 0}
