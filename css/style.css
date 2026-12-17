@@ -114,3 +114,10 @@ code{font-family:"JetBrains Mono",monospace;font-size:.92em;background:var(--pap
   color:var(--vermelhao);margin-right:.45rem}
 .cap-soc{padding-left:1.3rem;margin:0}
 .cap-soc li{margin:.3rem 0}
+
+.hero-acao{margin:1.6rem 0 0}
+.botao{display:inline-block;font-family:Inter,sans-serif;font-weight:700;font-size:.98rem;
+  color:var(--papel);background:var(--vermelhao);border:1.5px solid var(--vermelhao-escuro);
+  border-radius:6px;padding:.7rem 1.3rem;text-decoration:none}
+.botao:hover{background:var(--vermelhao-escuro)}
+.material-plano{border-top:1px dotted var(--linha);padding-top:.6rem;margin-top:.7rem}

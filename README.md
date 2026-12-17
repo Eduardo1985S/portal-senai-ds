@@ -6,7 +6,9 @@ ao Node/Express com MVC, PostgreSQL, React, React Native e ESP32.
 
 Esta é a **estrutura inicial**: página principal com os 4 semestres, cards das
 unidades, busca/filtro e a matriz do curso, mais uma página por unidade curricular
-com ementa, tópicos e o mapa das 20 semanas. Slides e apostilas ainda **não**
+com ementa, tópicos, capacidades e o mapa das 20 semanas. O
+[plano de curso oficial (PDF)](Plano_de_Curso_TDS_2024-2025__1.PDF) fica na raiz
+do repositório e está ligado na página principal e em cada unidade. Slides e apostilas ainda **não**
 estão ligados: cada página de unidade tem a seção de material marcada como
 "em breve", pronta para receber os links.
 
@@ -14,6 +16,7 @@ estão ligados: cada página de unidade tem a seção de material marcada como
 
 ```
 portal-senai-ds/
+├── Plano_de_Curso_TDS_2024-2025__1.PDF  # plano de curso oficial do SENAI-SP (fonte da matriz e das capacidades)
 ├── index.html          # página principal: curso, semestres, busca e matriz
 ├── unidades/           # uma página por unidade curricular (17)
 │   ├── logica-de-programacao.html
