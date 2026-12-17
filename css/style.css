@@ -121,3 +121,27 @@ code{font-family:"JetBrains Mono",monospace;font-size:.92em;background:var(--pap
   border-radius:6px;padding:.7rem 1.3rem;text-decoration:none}
 .botao:hover{background:var(--vermelhao-escuro)}
 .material-plano{border-top:1px dotted var(--linha);padding-top:.6rem;margin-top:.7rem}
+
+/* Persona: Mini Craque SENAI */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:2.5rem;align-items:center}
+.hero-figura{margin:0}
+.hero-figura img{width:100%;height:auto;display:block;border:1.5px solid var(--tinta);
+  border-radius:10px;box-shadow:6px 6px 0 var(--vermelhao)}
+.craque{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:2rem;align-items:center}
+.craque figure{margin:0}
+.craque img{width:100%;height:auto;display:block;border:1.5px solid var(--tinta);
+  border-radius:10px;box-shadow:5px 5px 0 var(--linha)}
+.craque figcaption{font-family:Inter,sans-serif;font-size:.85rem;color:var(--tinta-2);margin-top:.5rem}
+.uc-persona{float:right;margin:.2rem 0 1rem 1.4rem;width:8.2rem}
+.uc-persona img{width:100%;height:auto;display:block;border:1.5px solid var(--tinta);
+  border-radius:10px;box-shadow:4px 4px 0 var(--linha)}
+.uc-persona figcaption{font-family:Inter,sans-serif;font-size:.78rem;font-weight:600;
+  color:var(--tinta-2);text-align:center;margin-top:.4rem;line-height:1.35}
+@media (max-width:52rem){
+  .hero{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figura{max-width:17rem}
+  .craque{grid-template-columns:1fr;gap:1.2rem}
+}
+@media (max-width:30rem){
+  .uc-persona{width:6.4rem;margin-left:1rem}
+}

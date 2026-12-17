@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://portal-senai-ds.vercel.app/">
 <meta property="og:image" content="https://portal-senai-ds.vercel.app/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -28,6 +28,7 @@
 <main id="conteudo">
 
 <section class="hero">
+ <div class="hero-conteudo">
   <p class="rotulo">SENAI-SP · Curso técnico · 1.200 horas</p>
   <h1>Técnico em<br>Desenvolvimento<br>de <em>Sistemas</em></h1>
   <p class="hero-texto">Do primeiro algoritmo em Visualg ao aplicativo publicado e ao ESP32 conectado:
@@ -40,6 +41,11 @@
     <li><strong>20</strong> semanas por unidade</li>
   </ul>
   <p class="hero-acao"><a class="botao" href="Plano_de_Curso_TDS_2024-2025__1.PDF" target="_blank" rel="noopener">Plano de curso oficial (PDF)</a></p>
+ </div>
+ <figure class="hero-figura">
+  <img src="assets/mini-craque-hero.webp" width="392" height="752" fetchpriority="high"
+       alt="Mini Craque SENAI, personagem 3D de óculos e moletom vermelho do SENAI SP, com mochila nas costas e punho erguido">
+ </figure>
 </section>
 
 <section id="trilha" aria-labelledby="titulo-trilha">
@@ -48,6 +54,26 @@
   para o JS; o back-end é Node com Express e o padrão MVC já na primeira parte, salvando em JSON antes
   de conhecer banco de dados; o PostgreSQL entra na segunda parte. No front, CSS até Flexbox, depois
   Tailwind e React. No mobile, React Native. E no fim, hardware de verdade com ESP32.</p>
+</section>
+
+
+<section id="mini-craque" aria-labelledby="titulo-mini-craque">
+  <h2 id="titulo-mini-craque">Conheça o Mini Craque</h2>
+  <div class="craque">
+    <div>
+      <p>Esse é o <strong>Mini Craque SENAI</strong>, o personagem que acompanha você pelo portal.
+      De moletom vermelho, óculos e mochila nas costas, ele aparece em cada unidade
+      curricular com uma pose diferente: pensando na lógica, programando no notebook,
+      comemorando a entrega do projeto.</p>
+      <p>Quando bater a dúvida sobre o que estudar, procura o Mini Craque na página da
+      unidade: ele marca onde você está na trilha, do primeiro algoritmo até a defesa final.</p>
+    </div>
+    <figure>
+      <img src="assets/mini-craque-folha.webp" width="1152" height="768" loading="lazy"
+           alt="Folha de referência do Mini Craque SENAI com poses de parado, andando, correndo, pulando, programando no notebook, usando ferramenta, comemorando e expressões do rosto">
+      <figcaption>As poses e expressões do Mini Craque SENAI.</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section id="semestres" aria-labelledby="titulo-semestres">

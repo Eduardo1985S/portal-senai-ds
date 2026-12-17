@@ -8,7 +8,8 @@ Esta é a **estrutura inicial**: página principal com os 4 semestres, cards das
 unidades, busca/filtro e a matriz do curso, mais uma página por unidade curricular
 com ementa, tópicos, capacidades e o mapa das 20 semanas. O
 [plano de curso oficial (PDF)](Plano_de_Curso_TDS_2024-2025__1.PDF) fica na raiz
-do repositório e está ligado na página principal e em cada unidade. Slides e apostilas ainda **não**
+do repositório e está ligado na página principal e em cada unidade. A persona do portal é o **Mini Craque SENAI** (assets em `assets/`), que aparece na
+página principal e em cada unidade com uma pose diferente. Slides e apostilas ainda **não**
 estão ligados: cada página de unidade tem a seção de material marcada como
 "em breve", pronta para receber os links.
 
@@ -23,6 +24,7 @@ portal-senai-ds/
 │   ├── sistemas-operacionais.html
 │   ├── ...             # (semestres 1 a 4; partes 1/2/3 indicadas no título)
 │   └── projetos-de-software-3.html
+├── assets/             # persona Mini Craque SENAI (hero, poses por unidade, folha de referência)
 ├── css/
 │   └── style.css       # visual compartilhado: papel quente, tinta, vermelhão
 └── js/
