@@ -145,3 +145,24 @@ code{font-family:"JetBrains Mono",monospace;font-size:.92em;background:var(--pap
 @media (max-width:30rem){
   .uc-persona{width:6.4rem;margin-left:1rem}
 }
+
+/* Referências ao Plano de Curso (balão) */
+.cap-dica{font-family:Inter,sans-serif;font-size:.88rem;color:var(--tinta-2);margin:.4rem 0 0}
+.ref-btn{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;
+  width:1.55rem;height:1.55rem;margin-left:.35rem;padding:0;cursor:pointer;
+  background:transparent;border:none;border-radius:50%;
+  font-family:Inter,sans-serif;font-size:1rem;line-height:1;color:var(--vermelhao)}
+.ref-btn:hover,.ref-btn[aria-expanded="true"]{background:var(--vermelhao);color:var(--papel-2)}
+.rotulo .ref-btn{text-transform:none;letter-spacing:0}
+.ref-balao{position:fixed;z-index:60;max-width:min(19rem,calc(100vw - 1.5rem));
+  background:var(--tinta);color:var(--papel);border:1.5px solid var(--tinta);
+  border-radius:8px;box-shadow:5px 5px 0 var(--vermelhao);
+  padding:.75rem .9rem;font-family:Inter,sans-serif;font-size:.9rem;line-height:1.45}
+.ref-balao[hidden]{display:none}
+.ref-balao p{margin:0 0 .45rem}
+.ref-balao a{color:#ffd9a8;font-weight:700}
+.ref-balao a:hover{color:#fff}
+@media (prefers-reduced-motion:no-preference){
+  .ref-balao{animation:ref-sobe .14s ease-out}
+  @keyframes ref-sobe{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+}
