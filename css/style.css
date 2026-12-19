@@ -67,9 +67,40 @@ thead th{font-family:Inter,sans-serif;font-size:.8rem;letter-spacing:.1em;text-t
 tfoot th{border-top:2.5px solid var(--tinta);border-bottom:none;font-family:Fraunces,serif;font-size:1.1rem}
 .num{text-align:right;font-family:"JetBrains Mono",monospace;font-size:.95rem}
 .nota{color:var(--tinta-2);font-size:.97rem}
-.rodape{max-width:var(--largura);margin:0 auto;padding:1.6rem 1.25rem 2.4rem;
-  border-top:3px double var(--tinta);font-size:.98rem}
-.rodape-nota{color:var(--tinta-2)}
+/* Rodapé profissional com mini mapa do site */
+.rodape{background:var(--tinta);color:var(--papel);margin-top:3.5rem;
+  border-top:4px solid var(--vermelhao)}
+.rodape-interno{max-width:var(--largura);margin:0 auto;padding:2.4rem 1.25rem 1.6rem}
+.rodape-topo{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;align-items:flex-start;
+  padding-bottom:1.6rem;border-bottom:1px solid #4a4238}
+.rodape-marca{flex:1 1 18rem}
+.rodape-logo{font-family:Fraunces,serif;font-size:1.6rem;margin:0 0 .5rem}
+.rodape-logo strong{color:#e88a80}
+.rodape-curso{margin:0;color:#e6dcc8;font-size:.98rem;line-height:1.55}
+.rodape-curso strong{color:var(--papel)}
+.rodape-craque{height:72px;width:auto;align-self:center}
+.rodape h3{font-family:Inter,sans-serif;font-size:.8rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:#e88a80;margin:0 0 .7rem}
+.rodape ul{list-style:none;margin:0;padding:0}
+.rodape li{margin:0}
+.rodape a{color:var(--papel);text-decoration:none;display:inline-block;
+  padding:.32rem 0;font-family:Inter,sans-serif;font-size:.92rem;line-height:1.35}
+.rodape a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.rodape a[aria-current="page"]{color:#e88a80;font-weight:700}
+.rodape-principais{flex:0 1 14rem}
+.rodape-mapa{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8rem 2rem;
+  padding:1.8rem 0 .6rem}
+.rodape-col a span{color:#cbbfa5;font-size:.82rem;white-space:nowrap}
+.rodape-final{border-top:1px solid #4a4238;padding-top:1.1rem;margin:1rem 0 0;
+  font-family:Inter,sans-serif;font-size:.85rem;color:#cbbfa5}
+@media (max-width:56rem){
+  .rodape-mapa{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:34rem){
+  .rodape-mapa{grid-template-columns:1fr;gap:1.4rem}
+  .rodape a{padding:.45rem 0}
+  .rodape-craque{height:56px}
+}
 /* Página da unidade */
 .uc{padding-top:2rem}
 .migalha{font-family:Inter,sans-serif;font-size:.88rem;color:var(--tinta-2);margin:0 0 1.2rem}
@@ -172,10 +203,9 @@ code{font-family:"JetBrains Mono",monospace;font-size:.92em;background:var(--pap
   background:var(--linha);pointer-events:none}
 .progresso-barra{height:100%;background:var(--vermelhao);
   transform:scaleX(0);transform-origin:left center}
-.progresso-craque{position:absolute;top:4px;left:0;width:36px;height:36px;
-  border-radius:50%;overflow:hidden;border:2px solid var(--vermelhao);
-  background:#241d18;box-shadow:2px 2px 0 rgba(28,23,18,.35);will-change:transform}
-.progresso-craque img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.progresso-craque{position:absolute;top:2px;left:0;height:46px;
+  will-change:transform;filter:drop-shadow(1px 2px 1px rgba(28,23,18,.25))}
+.progresso-craque img{width:auto;height:100%;display:block}
 @media (prefers-reduced-motion:no-preference){
   .progresso-craque img{animation:craque-corre .38s ease-in-out infinite alternate}
   @keyframes craque-corre{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-2.5px) rotate(2deg)}}

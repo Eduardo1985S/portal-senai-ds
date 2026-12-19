@@ -12,7 +12,7 @@
   var img = document.createElement("img");
   img.alt = "";
   img.src = (location.pathname.indexOf("/unidades/") !== -1 ? "../" : "") +
-    "assets/mini-craque-correndo.webp";
+    "assets/mini-craque-correndo-transparente.webp";
   craque.appendChild(img);
   caixa.appendChild(barra);
   caixa.appendChild(craque);
@@ -24,7 +24,7 @@
     var total = document.documentElement.scrollHeight - window.innerHeight;
     var p = total > 0 ? Math.min(1, Math.max(0, window.scrollY / total)) : 0;
     barra.style.transform = "scaleX(" + p + ")";
-    var curso = window.innerWidth - 40; // largura útil menos o círculo
+    var curso = window.innerWidth - (craque.offsetWidth || 40); // largura útil menos o personagem
     craque.style.transform = "translateX(" + (p * curso) + "px)";
   }
   function pedir() {
