@@ -166,3 +166,20 @@ code{font-family:"JetBrains Mono",monospace;font-size:.92em;background:var(--pap
   .ref-balao{animation:ref-sobe .14s ease-out}
   @keyframes ref-sobe{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 }
+
+/* Barra de progresso de leitura com o Mini Craque correndo */
+.progresso{position:fixed;top:0;left:0;right:0;height:4px;z-index:55;
+  background:var(--linha);pointer-events:none}
+.progresso-barra{height:100%;background:var(--vermelhao);
+  transform:scaleX(0);transform-origin:left center}
+.progresso-craque{position:absolute;top:4px;left:0;width:36px;height:36px;
+  border-radius:50%;overflow:hidden;border:2px solid var(--vermelhao);
+  background:#241d18;box-shadow:2px 2px 0 rgba(28,23,18,.35);will-change:transform}
+.progresso-craque img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+@media (prefers-reduced-motion:no-preference){
+  .progresso-craque img{animation:craque-corre .38s ease-in-out infinite alternate}
+  @keyframes craque-corre{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-2.5px) rotate(2deg)}}
+}
+@media (prefers-reduced-motion:reduce){
+  .progresso-craque{display:none}
+}

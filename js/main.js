@@ -1,3 +1,40 @@
+// Portal SENAI DS — barra de progresso de leitura com o Mini Craque correndo.
+// Linha fixa no topo; o personagem acompanha a ponta conforme a rolagem.
+(function () {
+  "use strict";
+  var caixa = document.createElement("div");
+  caixa.className = "progresso";
+  caixa.setAttribute("aria-hidden", "true");
+  var barra = document.createElement("div");
+  barra.className = "progresso-barra";
+  var craque = document.createElement("div");
+  craque.className = "progresso-craque";
+  var img = document.createElement("img");
+  img.alt = "";
+  img.src = (location.pathname.indexOf("/unidades/") !== -1 ? "../" : "") +
+    "assets/mini-craque-correndo.webp";
+  craque.appendChild(img);
+  caixa.appendChild(barra);
+  caixa.appendChild(craque);
+  document.body.appendChild(caixa);
+
+  var agendado = false;
+  function atualizar() {
+    agendado = false;
+    var total = document.documentElement.scrollHeight - window.innerHeight;
+    var p = total > 0 ? Math.min(1, Math.max(0, window.scrollY / total)) : 0;
+    barra.style.transform = "scaleX(" + p + ")";
+    var curso = window.innerWidth - 40; // largura útil menos o círculo
+    craque.style.transform = "translateX(" + (p * curso) + "px)";
+  }
+  function pedir() {
+    if (!agendado) { agendado = true; requestAnimationFrame(atualizar); }
+  }
+  window.addEventListener("scroll", pedir, { passive: true });
+  window.addEventListener("resize", pedir);
+  atualizar();
+})();
+
 // Portal SENAI DS — referências ao Plano de Curso oficial (balão).
 // Mouse por cima, toque ou foco no ⓘ abre o balão; Esc ou toque fora fecha.
 (function () {
